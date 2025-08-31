@@ -1,0 +1,78 @@
+{
+  "name": "cenergy-site",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "framer-motion": "^11.0.0",
+    "lucide-react": "^0.446.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-scripts": "5.0.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.10"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+};
+# Cenergy Tech — Foil Assist System (React + Tailwind)
+
+This is a ready-to-deploy React + Tailwind MVP landing page for **Cenergy Tech Pty Ltd**. It focuses on Board Builders, highlighting the **Tracks Module** (easy install, 53 mm min thickness) and the **IP68 Battery Module**.
+
+## Local Development
+
+```bash
+npm install
+npm start
+```
+Visit http://localhost:3000
+
+## Deploy on Vercel (recommended)
+
+1. Push this folder to a new GitHub repo.
+2. Go to https://vercel.com → **New Project** → Import your repo.
+3. Framework preset: **Create React App** (defaults are fine).
+4. Deploy. Add your custom domain in Project → Settings → Domains.
+
+## Notes
+- Tech: React 18, TailwindCSS, Framer Motion, Lucide Icons.
+- Tailwind is enabled via `tailwind.config.js` + `postcss.config.js` and the `styles.css` entry file.
+- Edit content in `src/App.js`. Brand colours: gold `#E8B23E` (adjust in code if needed).
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ["./src/**/*.{js,jsx,ts,tsx}"],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+};
